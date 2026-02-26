@@ -13,7 +13,7 @@ import java.util.Arrays;
 public class BubbleSort {
     public static void sort(int[] arr) {
         //如果数组为空,或者数组只有一个元素,不用排序
-        if(arr == null || arr.length <=0){
+        if(arr == null || arr.length <=1){
             return;
         }
 
